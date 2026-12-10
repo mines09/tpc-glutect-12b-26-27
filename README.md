@@ -2,7 +2,7 @@
 
 Site do projeto Glutect, TPC da turma 12.º B do Agrupamento de Escolas da Maia, ano letivo 2026/2027.
 
-Publicado no GitHub Pages: https://mines09.github.io/tpc-glutect-12B-26-27/
+Publicado no GitHub Pages: https://tpc-glutect-12b-26-27.online/ (endereço antigo: https://mines09.github.io/tpc-glutect-12b-26-27/)
 
 ## Páginas
 
