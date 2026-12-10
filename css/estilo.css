@@ -222,18 +222,28 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
 .feedback h4 { margin: 0 0 6px; color: var(--magenta); }
 
 /* Revisão da literatura */
-.subtitulo-seccao { font-size: 1.4rem; margin: 36px 0 8px; color: var(--destaque); }
-.subtitulo-seccao:first-of-type { margin-top: 0; }
-.estudos { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 24px; }
+.estudos { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 24px; counter-reset: estudo; }
 .estudo, .tema {
   background: var(--branco); border: 1px solid var(--linha); border-radius: var(--raio); padding: 24px; box-shadow: var(--sombra);
 }
 .seccao:nth-of-type(even) .estudo, .seccao:nth-of-type(even) .tema { background: var(--fundo); }
 .estudo { border-left: 5px solid var(--destaque); }
-.estudo .num {
-  display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+.estudo { counter-increment: estudo; }
+.estudo::before {
+  content: counter(estudo); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
   background: var(--destaque); color: var(--sobre-destaque); font-weight: 800; margin-bottom: 8px;
 }
+.ligacoes-literatura { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.ligacoes-literatura a {
+  display: block; height: 100%; text-decoration: none; color: var(--azul);
+  background: var(--branco); border: 1px solid var(--linha); border-top: 5px solid var(--destaque);
+  border-radius: var(--raio); padding: 22px 24px; box-shadow: var(--sombra);
+}
+.seccao:nth-of-type(even) .ligacoes-literatura a { background: var(--fundo); }
+.ligacoes-literatura a:hover { border-top-color: var(--magenta); }
+.ligacoes-literatura strong { display: block; font-size: 1.2rem; margin-bottom: 4px; }
+.ligacoes-literatura strong::after { content: " →"; color: var(--magenta); }
+.ligacoes-literatura span { color: var(--azul-suave); }
 .estudo h4, .tema h4 { margin: 0 0 8px; font-size: 1.2rem; line-height: 1.3; }
 .estudo h4 a { color: var(--azul); }
 .estudo h4 a:hover { color: var(--magenta); }
@@ -326,7 +336,7 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
   .resumo-logo img, .versao .imagem, .versao > img { max-width: 220px; }
   .seccao { padding: 44px 0; }
   .ods-item { width: calc(50% - 8px); }
-  .temas { grid-template-columns: 1fr; }
+  .temas, .ligacoes-literatura { grid-template-columns: 1fr; }
   .membros { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .membro .foto { width: 110px; height: 110px; }
 }
