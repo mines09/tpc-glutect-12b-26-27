@@ -1,20 +1,20 @@
 /* Glutect · estilo comum a todas as páginas
-   As cores vêm do logótipo do projeto (Proposta B · Lupa). Palete: verde trigo.
+   As cores vêm do logótipo do projeto (Proposta B · Lupa). Palete: azul-petróleo (o azul do logótipo da escola).
    Para mudar a palete basta mudar as variáveis "--destaque*" e "--fundo*". */
 
 :root {
-  --destaque: #3f8a3a;          /* linhas do cabeçalho, cronologia, números */
-  --destaque-claro: #e3f0df;    /* menu ativo, caixas provisórias */
-  --destaque-rodape: #a8dba0;   /* títulos e ligações no rodapé escuro */
-  --fundo-abertura: #e3f0df;    /* faixa do logótipo no topo */
+  --destaque: #24808f;          /* linhas do cabeçalho, cronologia, números */
+  --destaque-claro: #dff0f3;    /* menu ativo, caixas provisórias */
+  --destaque-rodape: #8fd3e0;   /* títulos e ligações no rodapé escuro */
+  --fundo-abertura: #e1f1f4;    /* faixa do logótipo no topo */
   --sobre-destaque: #ffffff;    /* texto por cima de --destaque */
   --azul: #1f1a2e;
   --azul-suave: #4a4560;
   --verde: #3f8a3a;
   --magenta: #c0245c;
-  --fundo: #fbfdf9;
+  --fundo: #f9fcfd;
   --branco: #ffffff;
-  --linha: #d7e5d2;
+  --linha: #d3e6ea;
   --raio: 14px;
   --largura: 1080px;
   --sombra: 0 2px 10px rgba(31, 26, 46, 0.08);
