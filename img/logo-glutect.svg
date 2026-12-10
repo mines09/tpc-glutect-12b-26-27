@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="182 168 276 276" width="640" height="640">
+  <defs>
+    <clipPath id="lente"><circle cx="306" cy="284" r="91"/></clipPath>
+    <linearGradient id="deteccao" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c0245c" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#c0245c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="372" y1="350" x2="440" y2="417" stroke="#1f1a2e" stroke-width="23" stroke-linecap="round"/>
+  <circle cx="306" cy="284" r="100" fill="#ffffff"/>
+  <g clip-path="url(#lente)">
+    <g fill="#3f8a3a">
+      <rect x="303.5" y="232" width="5" height="133" rx="2.5"/>
+      <ellipse cx="306" cy="227" rx="6.5" ry="14.5"/>
+      <ellipse cx="295.5" cy="252" rx="8" ry="13" transform="rotate(-22 295.5 252)"/><ellipse cx="316.5" cy="252" rx="8" ry="13" transform="rotate(22 316.5 252)"/><ellipse cx="295.5" cy="275" rx="8" ry="13" transform="rotate(-22 295.5 275)"/><ellipse cx="316.5" cy="275" rx="8" ry="13" transform="rotate(22 316.5 275)"/><ellipse cx="295.5" cy="298" rx="8" ry="13" transform="rotate(-22 295.5 298)"/><ellipse cx="316.5" cy="298" rx="8" ry="13" transform="rotate(22 316.5 298)"/><ellipse cx="295.5" cy="322" rx="8" ry="13" transform="rotate(-22 295.5 322)"/><ellipse cx="316.5" cy="322" rx="8" ry="13" transform="rotate(22 316.5 322)"/>
+    </g>
+    <rect x="200" y="251" width="220" height="42" fill="url(#deteccao)"/>
+    <rect x="200" y="243" width="220" height="8" fill="#c0245c"/>
+  </g>
+  <circle cx="306" cy="284" r="100" fill="none" stroke="#1f1a2e" stroke-width="18"/>
+  
+</svg>

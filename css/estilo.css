@@ -1,16 +1,20 @@
 /* Glutect · estilo comum a todas as páginas
-   As cores vêm do logótipo do projeto (Proposta B · Lupa). */
+   As cores vêm do logótipo do projeto (Proposta B · Lupa). Palete: verde trigo.
+   Para mudar a palete basta mudar as variáveis "--destaque*" e "--fundo*". */
 
 :root {
-  --mostarda: #e2b33c;
-  --mostarda-clara: #f6e7bd;
+  --destaque: #3f8a3a;          /* linhas do cabeçalho, cronologia, números */
+  --destaque-claro: #e3f0df;    /* menu ativo, caixas provisórias */
+  --destaque-rodape: #a8dba0;   /* títulos e ligações no rodapé escuro */
+  --fundo-abertura: #e3f0df;    /* faixa do logótipo no topo */
+  --sobre-destaque: #ffffff;    /* texto por cima de --destaque */
   --azul: #1f1a2e;
   --azul-suave: #4a4560;
   --verde: #3f8a3a;
   --magenta: #c0245c;
-  --fundo: #fffdf7;
+  --fundo: #fbfdf9;
   --branco: #ffffff;
-  --linha: #e6e0d0;
+  --linha: #d7e5d2;
   --raio: 14px;
   --largura: 1080px;
   --sombra: 0 2px 10px rgba(31, 26, 46, 0.08);
@@ -49,7 +53,7 @@ a:hover { color: var(--azul); }
 .cabecalho {
   position: sticky; top: 0; z-index: 50;
   background: var(--branco);
-  border-bottom: 4px solid var(--mostarda);
+  border-bottom: 4px solid var(--destaque);
   box-shadow: var(--sombra);
 }
 
@@ -66,7 +70,7 @@ a:hover { color: var(--azul); }
   border-radius: 10px; padding: 4px 12px; line-height: 1.2;
   font-weight: 700; white-space: nowrap;
 }
-.ano-letivo small { font-weight: 400; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mostarda); }
+.ano-letivo small { font-weight: 400; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--destaque-rodape); }
 
 .menu { margin-left: auto; display: flex; align-items: center; gap: 4px; }
 .menu ul { list-style: none; display: flex; gap: 2px; margin: 0; padding: 0; }
@@ -74,7 +78,7 @@ a:hover { color: var(--azul); }
   display: block; padding: 8px 10px; border-radius: 8px;
   color: var(--azul); text-decoration: none; font-weight: 600; font-size: 0.95rem;
 }
-.menu a:hover, .menu a[aria-current="page"] { background: var(--mostarda-clara); }
+.menu a:hover, .menu a[aria-current="page"] { background: var(--destaque-claro); }
 
 .lingua {
   display: flex; border: 2px solid var(--azul); border-radius: 999px; overflow: hidden; margin-left: 8px;
@@ -92,9 +96,9 @@ a:hover { color: var(--azul); }
 
 /* ---------- Abertura ---------- */
 
-.abertura { background: var(--mostarda); padding: 40px 0 48px; }
+.abertura { background: var(--fundo-abertura); padding: 40px 0 48px; }
 .abertura .contentor { display: grid; grid-template-columns: 340px 1fr; gap: 40px; align-items: center; }
-.abertura .logo-projeto { border-radius: var(--raio); box-shadow: 0 6px 24px rgba(31, 26, 46, 0.25); }
+.abertura .logo-projeto { filter: drop-shadow(0 6px 14px rgba(31, 26, 46, 0.18)); }
 .abertura h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: 1.05; margin: 0 0 8px; letter-spacing: 0.02em; }
 .abertura .subtitulo { font-size: 1.25rem; font-weight: 600; margin: 0 0 16px; }
 .abertura p { max-width: 560px; }
@@ -114,8 +118,8 @@ a:hover { color: var(--azul); }
 
 /* Texto provisório: bem visível para não escapar na revisão final */
 .provisorio {
-  background: repeating-linear-gradient(135deg, #fff8e1 0 12px, #fdf1cc 12px 24px);
-  border: 2px dashed var(--mostarda); border-radius: 10px; padding: 12px 16px;
+  background: repeating-linear-gradient(135deg, var(--branco) 0 12px, var(--destaque-claro) 12px 24px);
+  border: 2px dashed var(--destaque); border-radius: 10px; padding: 12px 16px;
 }
 .provisorio::before {
   content: attr(data-etiqueta); display: block; margin-bottom: 2px;
@@ -142,7 +146,7 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
 .seccao:nth-of-type(even) .cartao { background: var(--fundo); }
 .cartao .num {
   display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
-  background: var(--mostarda); font-weight: 800; margin-bottom: 8px;
+  background: var(--destaque); color: var(--sobre-destaque); font-weight: 800; margin-bottom: 8px;
 }
 .cartao h3 { margin: 0 0 6px; font-size: 1.15rem; }
 .cartao p { margin: 0; }
@@ -166,7 +170,7 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
 .nota-legendas { font-size: 0.95rem; color: var(--azul-suave); }
 
 /* Cronograma e linha do tempo */
-.linha-tempo { list-style: none; margin: 0; padding: 0 0 0 28px; border-left: 4px solid var(--mostarda); }
+.linha-tempo { list-style: none; margin: 0; padding: 0 0 0 28px; border-left: 4px solid var(--destaque); }
 .linha-tempo li { position: relative; margin: 0 0 24px; }
 .linha-tempo li::before {
   content: ""; position: absolute; left: -38px; top: 6px; width: 16px; height: 16px; border-radius: 50%;
@@ -201,7 +205,7 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
 }
 .versao .imagem {
   aspect-ratio: 1; border-radius: 10px; display: grid; place-items: center; text-align: center;
-  background: var(--mostarda-clara); color: var(--azul-suave); font-weight: 700; font-size: 0.9rem; padding: 10px;
+  background: var(--destaque-claro); color: var(--azul-suave); font-weight: 700; font-size: 0.9rem; padding: 10px;
 }
 .versao > img { border-radius: 10px; }
 .versao.final { border: 3px solid var(--verde); }
@@ -218,11 +222,11 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
 /* ---------- Rodapé ---------- */
 
 .rodape { background: var(--azul); color: var(--branco); padding: 48px 0 24px; margin-top: 0; }
-.rodape a { color: var(--mostarda); }
+.rodape a { color: var(--destaque-rodape); }
 .grupo-logos { margin-bottom: 32px; }
 .grupo-logos[hidden] { display: none; }
 .grupo-logos h2 {
-  font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--mostarda); margin: 0 0 14px;
+  font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--destaque-rodape); margin: 0 0 14px;
 }
 .grupo-logos ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px; }
 .grupo-logos li a, .grupo-logos li > span {
@@ -233,7 +237,7 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
   border-top: 1px solid rgba(255, 255, 255, 0.2); padding-top: 18px;
   display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center; font-size: 0.95rem;
 }
-.rodape-fim .ano-letivo { background: var(--mostarda); color: var(--azul); }
+.rodape-fim .ano-letivo { background: var(--destaque-rodape); color: var(--azul); }
 .rodape-fim .ano-letivo small { color: var(--azul); }
 
 /* ---------- Telemóvel ---------- */
@@ -242,7 +246,7 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
   .botao-menu { display: block; }
   .menu {
     display: none; position: absolute; left: 0; right: 0; top: 100%;
-    background: var(--branco); border-bottom: 4px solid var(--mostarda); box-shadow: var(--sombra);
+    background: var(--branco); border-bottom: 4px solid var(--destaque); box-shadow: var(--sombra);
     flex-direction: column; align-items: stretch; padding: 8px 20px 16px; margin: 0;
   }
   .menu.aberto { display: flex; }
