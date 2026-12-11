@@ -308,7 +308,9 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
 .diapositivo-texto h3 { margin: 0 0 8px; font-size: 1.15rem; }
 .diapositivo-texto summary { cursor: pointer; font-weight: 700; color: var(--destaque); }
 .diapositivo-texto[open] summary { margin-bottom: 8px; }
-.diapositivo-texto p:last-child, .diapositivo-texto ul:last-child { margin-bottom: 0; }
+.diapositivo-texto p:last-child, .diapositivo-texto ul:last-child, .diapositivo-texto blockquote:last-child { margin-bottom: 0; }
+.diapositivo-texto li { margin-bottom: 6px; }
+.diapositivo-texto blockquote { margin: 12px 0; padding: 4px 0 4px 14px; border-left: 4px solid var(--destaque); font-style: italic; }
 .portefolio-texto { gap: 20px; }
 .portefolio-parte {
   background: var(--branco); border: 1px solid var(--linha); border-left: 6px solid var(--destaque);
