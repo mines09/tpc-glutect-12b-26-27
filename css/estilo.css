@@ -220,10 +220,8 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
   padding: 2px 10px; border-radius: 999px; margin-bottom: 6px;
 }
 .versao h3 { margin: 0 0 4px; }
-.feedback {
-  margin-top: 14px; border-left: 5px solid var(--magenta); background: #fbeef3; padding: 12px 16px; border-radius: 0 10px 10px 0;
-}
-.feedback h4 { margin: 0 0 6px; color: var(--magenta); }
+.feedback { margin-top: 18px; }
+.feedback h4 { margin: 0 0 6px; color: var(--azul); }
 
 /* Revisão da literatura */
 .estudos { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 24px; counter-reset: estudo; }
