@@ -214,7 +214,10 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
   background: var(--destaque-claro); color: var(--azul-suave); font-weight: 700; font-size: 0.9rem; padding: 10px;
 }
 .versao > img { border-radius: 10px; }
-.versao.final { border: 3px solid var(--verde); }
+.versao.final { border: 3px solid var(--verde); background: #eef6ec; }
+.versao.final h4 { margin: 16px 0 4px; }
+.versao.final ul { margin: 0; padding-left: 1.2em; }
+.versao.final ul li { margin-bottom: 4px; }
 .versao .etiqueta-final {
   display: inline-block; background: var(--verde); color: var(--branco); font-size: 0.8rem; font-weight: 800;
   padding: 2px 10px; border-radius: 999px; margin-bottom: 6px;
