@@ -291,7 +291,6 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
   font-weight: 700; border-style: dashed;
 }
 .membro h3 { margin: 0; font-size: 1.15rem; }
-.membro .ver-portefolio { margin: 4px 0 0; font-size: 0.9rem; color: var(--azul-suave); }
 
 /* Portefólio de um membro */
 .abertura-membro .contentor { grid-template-columns: 220px 1fr; }
