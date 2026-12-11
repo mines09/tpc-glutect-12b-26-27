@@ -162,15 +162,11 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
   position: relative; aspect-ratio: 16 / 9; max-width: 860px; border-radius: var(--raio); overflow: hidden;
   background: var(--azul); box-shadow: var(--sombra);
 }
-.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video iframe, .video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
 .video .sem-video {
   position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 20px;
   color: var(--branco);
 }
-a.sem-video { text-decoration: none; transition: background 0.2s; }
-a.sem-video:hover, a.sem-video:focus-visible { background: rgba(255, 255, 255, 0.08); }
-a.sem-video:hover .play { transform: scale(1.08); }
-.video .play { transition: transform 0.2s; }
 .video .sem-video strong { display: block; font-size: 1.3rem; }
 .video .play {
   width: 72px; height: 72px; border-radius: 50%; background: var(--magenta); margin: 0 auto 12px;
