@@ -139,10 +139,8 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
 }
 .ods-item .numero { font-size: 2.4rem; line-height: 1; }
 .ods-item .nome { font-size: 0.85rem; line-height: 1.2; }
-.ods-3 { background: #4c9f38; }   /* cor oficial do ODS 3 */
-.ods-12 { background: #bf8b2e; }  /* cor oficial do ODS 12 */
 .ods-linha { display: flex; align-items: center; gap: 20px; flex: 1 1 420px; }
-.ods-linha .ods-item { flex: 0 0 140px; }
+.ods-icone { flex: 0 0 140px; width: 140px; height: 140px; border-radius: 10px; }
 .ods-linha p { margin: 0; }
 
 /* Cartões dos problemas parcelares */
@@ -363,7 +361,7 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
   .resumo-logo img, .versao .imagem, .versao > img { max-width: 220px; }
   .seccao { padding: 44px 0; }
   .ods-item { width: calc(50% - 8px); }
-  .ods-linha .ods-item { flex-basis: 110px; }
+  .ods-icone { flex-basis: 110px; width: 110px; height: 110px; }
   .temas, .ligacoes-literatura { grid-template-columns: 1fr; }
   .membros { grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .membro .foto { width: 110px; height: 110px; }
