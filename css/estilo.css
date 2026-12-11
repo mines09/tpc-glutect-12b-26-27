@@ -309,6 +309,17 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
 .diapositivo-texto summary { cursor: pointer; font-weight: 700; color: var(--destaque); }
 .diapositivo-texto[open] summary { margin-bottom: 8px; }
 .diapositivo-texto p:last-child, .diapositivo-texto ul:last-child { margin-bottom: 0; }
+.portefolio-texto { gap: 20px; }
+.portefolio-parte {
+  background: var(--branco); border: 1px solid var(--linha); border-left: 6px solid var(--destaque);
+  border-radius: var(--raio); box-shadow: var(--sombra); padding: 22px 26px;
+}
+.portefolio-parte h3 { margin: 0 0 10px; font-size: 1.25rem; display: flex; align-items: center; gap: 10px; }
+.portefolio-parte .numero {
+  display: inline-grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 50%;
+  background: var(--destaque); color: var(--sobre-destaque); font-size: 1rem;
+}
+.portefolio-parte p:last-child { margin-bottom: 0; }
 .visualmente-oculto {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
   clip: rect(0 0 0 0); white-space: nowrap; border: 0;
@@ -369,7 +380,7 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
   .membro .foto { width: 110px; height: 110px; }
   .abertura-membro .contentor { grid-template-columns: 1fr; }
   .foto-membro { width: 160px; height: 160px; }
-  .diapositivo-texto { padding: 14px 16px; }
+  .diapositivo-texto, .portefolio-parte { padding: 14px 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
