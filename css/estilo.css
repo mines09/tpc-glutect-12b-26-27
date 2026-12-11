@@ -162,7 +162,7 @@ p.provisorio, li.provisorio { margin: 0 0 12px; }
   position: relative; aspect-ratio: 16 / 9; max-width: 860px; border-radius: var(--raio); overflow: hidden;
   background: var(--azul); box-shadow: var(--sombra);
 }
-.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video iframe, .video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
 .video .sem-video {
   position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 20px;
   color: var(--branco);
